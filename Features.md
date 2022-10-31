@@ -10,4 +10,4 @@
 * Jederzeit neue Sprachen anwendbar!
 * Schnell und performant dank verbesserter Cache-Funktionalität!
 * Durchgehend valider XHTML Code!
-* Benötigt PHP ab V5.1 und **keine** Datenbank, wie z.B. MySQL!
+* Benötigt PHP ab V5.3 und **keine** Datenbank, wie z.B. MySQL!
